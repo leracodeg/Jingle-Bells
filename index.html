@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Árvore de Natal Interativa 🎄</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Canvas para a neve e partículas mágicas -->
+    <canvas id="snowCanvas"></canvas>
+
+    <div class="container">
+        <header>
+            <h1>Feliz Natal!</h1>
+            <p>Clique na árvore para soltar magia ✨</p>
+        </header>
+
+        <main class="scene">
+            <!-- Árvore de Natal -->
+            <div class="tree" id="tree">
+                <div class="star">★</div>
+                
+                <!-- Camadas da Árvore -->
+                <div class="layer layer-1"></div>
+                <div class="layer layer-2"></div>
+                <div class="layer layer-3"></div>
+                <div class="layer layer-4"></div>
+
+                <!-- Container onde o JS vai gerar as luzes e enfeites -->
+                <div id="ornaments"></div>
+
+                <!-- Tronco -->
+                <div class="trunk"></div>
+            </div>
+
+            <!-- Presentes -->
+            <div class="gifts">
+                <div class="gift gift-1">
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift gift-2">
+                    <div class="ribbon"></div>
+                </div>
+                <div class="gift gift-3">
+                    <div class="ribbon"></div>
+                </div>
+            </div>
+
+            <!-- Chão com neve -->
+            <div class="snow-ground"></div>
+        </main>
+
+        <!-- Painel de Controles -->
+        <div class="controls">
+            <button id="toggleLights">💡 Desligar Luzes</button>
+            <button id="changeMode">⚡ Modo: Pisca-Pisca</button>
+            <button id="toggleSnow">❄️ Parar Neve</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
